@@ -18,3 +18,4 @@ A Região SUL foi a que mais recebeu medicamentos, aproximadamente 20k, seguida 
 
 Parte 1 - tarefa 6: "...escreva três linhas justificando a escolha de três grupos."
 Resposta:
+Criamos os 3 grupos conforme o solicitado: Baixa, Média e Alto volume. Comparamos com o Sillouette que dividiu em 6 grupos e concluímos que os 3 grupos são mais fáceis de agrupar os valores enviados para cada UF.
